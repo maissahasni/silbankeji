@@ -1,0 +1,18 @@
+version: 1
+bands:
+  - min_score: 0
+    eligible: false
+    reason: SCORE_BELOW_MINIMUM
+  - min_score: 40
+    eligible: true
+    limit_millimes: 50000
+    tenor_days: 30
+  - min_score: 70
+    eligible: true
+    limit_millimes: 200000
+    tenor_days: 60
+blocks:
+  - GAMING_PATTERN
+  - MINOR
+  - SANDBOX
+  - OPEN_CREDIT

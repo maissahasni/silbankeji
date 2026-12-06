@@ -1,0 +1,12 @@
+{
+  "name": "Silbankeji",
+  "short_name": "Silbankeji",
+  "description": "Prototype wallet with Silbankeji, an assistant that speaks Tunisian Darija. Simulated money.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4efe6",
+  "theme_color": "#0f5c59",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

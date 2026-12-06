@@ -1,0 +1,10 @@
+version: 1
+# Per-transaction and rolling 24-hour limits, in millimes. Sandbox money has no limits.
+adult:
+  per_transaction_millimes: 1000000
+  daily_millimes: 3000000
+minor:
+  per_transaction_millimes: 50000
+  daily_millimes: 100000
+# A first payment above this amount to someone new asks for an extra confirmation.
+unusual_amount_floor_millimes: 100000

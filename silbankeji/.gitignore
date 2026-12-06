@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.mypy_cache/
+.env
+backend/data/
+*.db
+node_modules/
+dist/
+.DS_Store
+*.tsbuildinfo
+test-results/
+playwright-report/
+frontend/public/dev-dist/

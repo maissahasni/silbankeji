@@ -1,0 +1,18 @@
+version: 1
+window_days: 90
+min_amount_millimes: 1000
+circular_window_hours: 72
+max_score: 100
+premium_bonus_cap: 5
+weights:
+  transaction_count: 25
+  regularity: 20
+  counterparty_diversity: 25
+  family_network: 15
+  category_variety: 15
+targets:
+  transaction_count: 20
+  active_weeks: 8
+  counterparties: 8
+  family_members: 3
+  categories: 5

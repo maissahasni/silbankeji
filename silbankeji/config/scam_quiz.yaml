@@ -1,0 +1,63 @@
+version: 1
+# "Vrai wala arnaque?" scenarios. answer is "real" or "scam".
+# Tunisian, written the way people talk. Native-speaker review wanted for every line, like the lexicon.
+labels:
+  real: { arabizi: "Vrai", ar: "صحيح" }
+  scam: { arabizi: "Arnaque", ar: "نصب" }
+scenarios:
+  - id: otp_call
+    answer: scam
+    prompt:
+      arabizi: "Wa7ed y3ayetlek w yo9olek: 'Ena men Kashy, 3andek mochkla fel compte mte3ek. A3tini el code elli jek fel SMS.'"
+      ar: "واحد يعيّطلك ويقولك: 'أنا من كاشي، عندك مشكلة في الكومبت متاعك. عطيني الكود اللي جاك في الـSMS.'"
+    why:
+      arabizi: "Arnaque. El code w el PIN mte3ek ma t3ethomch l 7ata wa7ed, 7atta kan yo9olek howa men Kashy."
+      ar: "نصب. الكود والـPIN متاعك ما تعطيهمش لحتى واحد، حتى كان يقولك هو من كاشي."
+  - id: canteen_qr
+    answer: real
+    prompt:
+      arabizi: "Fel cantine, el caissier ya3tik el QR mte3ou. Fel telifoun mte3ek yetla3lek 'Cantine Ennour' w el mablagh, 9bal ma tconfirmi."
+      ar: "في الكانتين، الكاسيي يعطيك الـQR متاعو. في التليفون متاعك يطلعلك 'Cantine Ennour' والمبلغ، قبل ما تأكّد."
+    why:
+      arabizi: "Vrai. Dima chouf el esm w el mablagh 9bal ma tconfirmi."
+      ar: "صحيح. ديما شوف الاسم والمبلغ قبل ما تأكّد."
+  - id: prize_sms
+    answer: scam
+    prompt:
+      arabizi: "SMS: 'Rba7t 500 dinar! Dous 3al lien w 7ot el PIN mte3ek bech tekhou flousek.'"
+      ar: "SMS: 'ربحت 500 دينار! دوس على اللين وحطّ الـPIN متاعك باش تاخذ فلوسك.'"
+    why:
+      arabizi: "Arnaque. 7ata wa7ed ma yotlob el PIN bech yab3athlek flous."
+      ar: "نصب. حتى واحد ما يطلب الـPIN باش يبعثلك فلوس."
+  - id: family_free
+    answer: real
+    prompt:
+      arabizi: "Khouk yab3athlek 10 dinar. Fel app yetla3lek 'a3ila: bla 3omoula'."
+      ar: "خوك يبعثلك 10 دينار. في الأبليكاسيون يطلعلك 'عايلة: بلا عمولة'."
+    why:
+      arabizi: "Vrai. Bin el a3ila fel wallet, el flous tmchi bla 3omoula."
+      ar: "صحيح. بين العايلة في الوالات، الفلوس تمشي بلا عمولة."
+  - id: urgent_cousin
+    answer: scam
+    prompt:
+      arabizi: "WhatsApp men nemra jdida: 'Ena weld 3ammek, telifouni dhaa3. Ab3athli 200 dinar tawa bsor3a!'"
+      ar: "واتساب من نمرة جديدة: 'أنا ولد عمّك، تليفوني ضاع. ابعثلي 200 دينار توّا بسرعة!'"
+    why:
+      arabizi: "Arnaque. 3ayet l weld 3ammek 3al nemra el 9dima 9bal ma tab3ath."
+      ar: "نصب. عيّط لولد عمّك على النمرة القديمة قبل ما تبعث."
+  - id: agent_pin
+    answer: scam
+    prompt:
+      arabizi: "El wakil yo9olek: 'A3tini el PIN mte3ek bech nkammel el 3amaliya bsor3a.'"
+      ar: "الوكيل يقولك: 'عطيني الـPIN متاعك باش نكمّل العملية بسرعة.'"
+    why:
+      arabizi: "Arnaque. El PIN enti wa7dek elli tektbou."
+      ar: "نصب. الـPIN إنتي وحدك اللي تكتبو."
+  - id: fee_shown
+    answer: real
+    prompt:
+      arabizi: "9bal ma tab3ath 30 dinar l nemra jdida, el wara9a tgolek 'el 3omoula 0,5 DT'."
+      ar: "قبل ما تبعث 30 دينار لنمرة جديدة، الورقة تقولك 'العمولة 0,5 DT'."
+    why:
+      arabizi: "Vrai. Dima chouf el 3omoula 9bal ma tconfirmi."
+      ar: "صحيح. ديما شوف العمولة قبل ما تأكّد."

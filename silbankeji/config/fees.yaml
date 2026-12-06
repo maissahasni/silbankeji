@@ -1,0 +1,7 @@
+version: 1
+# Linked family transfers stay free. The loader rejects any other value.
+p2p_family_millimes: 0
+p2p_other_millimes: 500
+welcome_deposit_millimes: 5000
+premium_monthly_millimes: 3000
+premium_yearly_millimes: 30000

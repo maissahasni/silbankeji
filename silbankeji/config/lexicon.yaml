@@ -1,0 +1,113 @@
+# Tunisian Darija lexicon. Arabizi: 3 = ع, 7 = ح, 9 = ق, kh = خ, gh = غ, ch = ش.
+# Native-speaker review is still wanted for every line (see phrases.py and scam_quiz.yaml).
+preferred:
+  - { arabizi: "aslema", arabic: "عسلامة", gloss: "hello" }
+  - { arabizi: "ahla", arabic: "أهلا", gloss: "hi" }
+  - { arabizi: "labes", arabic: "لاباس", gloss: "how are you / all good" }
+  - { arabizi: "chnowa", arabic: "شنوّة", gloss: "what" }
+  - { arabizi: "3lech", arabic: "علاش", gloss: "why" }
+  - { arabizi: "kifech", arabic: "كيفاش", gloss: "how" }
+  - { arabizi: "win", arabic: "وين", gloss: "where" }
+  - { arabizi: "chkoun", arabic: "شكون", gloss: "who" }
+  - { arabizi: "wa9tech", arabic: "وقتاش", gloss: "when" }
+  - { arabizi: "9addech", arabic: "قدّاش", gloss: "how much" }
+  - { arabizi: "tawa", arabic: "توّا", gloss: "now" }
+  - { arabizi: "bahi", arabic: "باهي", gloss: "ok / good" }
+  - { arabizi: "mrigel", arabic: "مريڨل", gloss: "great / well done" }
+  - { arabizi: "barcha", arabic: "برشا", gloss: "a lot" }
+  - { arabizi: "chwaya", arabic: "شوية", gloss: "a little" }
+  - { arabizi: "flous", arabic: "فلوس", gloss: "money" }
+  - { arabizi: "dinar", arabic: "دينار", gloss: "dinar" }
+  - { arabizi: "ey", arabic: "إيه", gloss: "yes" }
+  - { arabizi: "le", arabic: "لا", gloss: "no" }
+  - { arabizi: "mouch", arabic: "موش", gloss: "not" }
+  - { arabizi: "famma", arabic: "فمّا", gloss: "there is" }
+  - { arabizi: "ma famma chay", arabic: "ما فمّا شي", gloss: "there is nothing" }
+  - { arabizi: "3andi", arabic: "عندي", gloss: "I have" }
+  - { arabizi: "3andek", arabic: "عندك", gloss: "you have" }
+  - { arabizi: "ma 3andekch", arabic: "ما عندكش", gloss: "you don't have (the -ch negation)" }
+  - { arabizi: "mte3i", arabic: "متاعي", gloss: "mine" }
+  - { arabizi: "mte3ek", arabic: "متاعك", gloss: "yours" }
+  - { arabizi: "n7eb", arabic: "نحب", gloss: "I want" }
+  - { arabizi: "t7eb", arabic: "تحب", gloss: "you want" }
+  - { arabizi: "bech", arabic: "باش", gloss: "will / in order to" }
+  - { arabizi: "ab3ath", arabic: "ابعث", gloss: "send" }
+  - { arabizi: "khalles", arabic: "خلّص", gloss: "pay" }
+  - { arabizi: "netsallef", arabic: "نتسلّف", gloss: "I borrow" }
+  - { arabizi: "nsalfouk", arabic: "نسلّفوك", gloss: "we lend you" }
+  - { arabizi: "twaffer", arabic: "توفّر", gloss: "save" }
+  - { arabizi: "dous", arabic: "دوس", gloss: "press" }
+  - { arabizi: "goulli", arabic: "قولّي", gloss: "tell me" }
+  - { arabizi: "ya3tik es-sa7a", arabic: "يعطيك الصحة", gloss: "thank you" }
+  - { arabizi: "bla jmil", arabic: "بلا جميل", gloss: "you're welcome" }
+  - { arabizi: "ma3lich", arabic: "ماعليش", gloss: "never mind" }
+  - { arabizi: "yemma", arabic: "يما", gloss: "mum" }
+  - { arabizi: "bouya", arabic: "بوية", gloss: "dad" }
+  - { arabizi: "khouya", arabic: "خويا", gloss: "brother" }
+  - { arabizi: "7anout", arabic: "حانوت", gloss: "shop" }
+  - { arabizi: "shashiya", arabic: "شاشية", gloss: "traditional red cap" }
+  - { arabizi: "tajriba", arabic: "تجربة", gloss: "practice mode" }
+  - { arabizi: "wakil", arabic: "وكيل", gloss: "cash agent" }
+banned_msa:
+  - "أريد"
+  - "أود"
+  - "من فضلك"
+  - "سوف"
+  - "لماذا"
+  - "ماذا"
+  - "كيف حالك"
+  - "رصيد"
+  - "لديك"
+  - "يمكنك"
+  - "يرجى"
+  - "حالياً"
+  - "الآن"
+  - "لقد"
+  - "جداً"
+  - "حسناً"
+  - "نود"
+  - "هل"
+banned_other_dialect:
+  - { word: "إزيك", dialect: "egyptian" }
+  - { word: "عامل إيه", dialect: "egyptian" }
+  - { word: "عايز", dialect: "egyptian" }
+  - { word: "كويس", dialect: "egyptian" }
+  - { word: "دلوقتي", dialect: "egyptian" }
+  - { word: "ازاي", dialect: "egyptian" }
+  - { word: "شلونك", dialect: "gulf" }
+  - { word: "وايد", dialect: "gulf" }
+  - { word: "أبي", dialect: "gulf" }
+  - { word: "زين", dialect: "gulf" }
+  - { word: "هلق", dialect: "levantine" }
+  - { word: "هلأ", dialect: "levantine" }
+  - { word: "شو", dialect: "levantine" }
+  - { word: "كيفك", dialect: "levantine" }
+  - { word: "كتير", dialect: "levantine" }
+  - { word: "ليش", dialect: "levantine" }
+french_loans_allowed:
+  - "facture"
+  - "solde"
+  - "recharge"
+  - "merci"
+  - "score"
+  - "arnaque"
+  - "wallet"
+  - "pub"
+  - "cash"
+  - "bravo"
+  - "mission"
+  - "quiz"
+  - "lien"
+  - "premium"
+  - "cantine"
+  - "telifoun"
+examples:
+  - "Aslema, ena Silbankeji. Chnowa t7eb?"
+  - "Ab3ath 20 dinar l Hedi."
+  - "Khalles facture STEG."
+  - "Chnowa el score mte3i?"
+  - "Labes? 3andek 80 dinar."
+  - "Bahi, tawa nchoufelek el solde."
+  - "Flousek ma yekfouch, 3andek 12 dinar bark."
+  - "Ya3tik es-sa7a."
+  - "Bla jmil, ena hna dima."

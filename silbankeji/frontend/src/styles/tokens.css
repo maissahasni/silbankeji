@@ -1,0 +1,53 @@
+:root {
+  color-scheme: light;
+  --sb-bg: #f4efe6;
+  --sb-surface: #fffcf7;
+  --sb-ink: #1f1a14;
+  --sb-muted: #4a433a;
+  --sb-primary: #0f5c59;
+  --sb-primary-ink: #ffffff;
+  --sb-accent: #b42318;
+  --sb-line: #e4dcd0;
+  --sb-danger: #9f1239;
+  --sb-ok: #0f6e56;
+  --sb-warning: #9a3412;
+  --sb-font-latin: "IBM Plex Sans", "Segoe UI", sans-serif;
+  --sb-font-arabic: "IBM Plex Sans Arabic", "Tahoma", sans-serif;
+  --sb-text-xs: 0.75rem;
+  --sb-text-sm: 0.875rem;
+  --sb-text-md: 1rem;
+  --sb-text-lg: 1.25rem;
+  --sb-text-xl: 1.5rem;
+  --sb-text-display: 2rem;
+  --sb-space-1: 0.25rem;
+  --sb-space-2: 0.5rem;
+  --sb-space-3: 0.75rem;
+  --sb-space-4: 1rem;
+  --sb-space-5: 1.5rem;
+  --sb-space-6: 2rem;
+  --sb-space-8: 3rem;
+  --sb-radius-sm: 8px;
+  --sb-radius-card: 16px;
+  --sb-radius-sheet: 20px;
+  --sb-radius-phone: 28px;
+  --sb-radius-pill: 999px;
+  --sb-tap: 48px;
+  --sb-duration: 180ms;
+  --sb-phone: 390px;
+  --sb-skin: #f0c2a0;
+}
+
+@theme inline {
+  --color-canvas: var(--sb-bg);
+  --color-surface: var(--sb-surface);
+  --color-ink: var(--sb-ink);
+  --color-muted: var(--sb-muted);
+  --color-primary: var(--sb-primary);
+  --color-primary-ink: var(--sb-primary-ink);
+  --color-accent: var(--sb-accent);
+  --color-line: var(--sb-line);
+  --font-sans: var(--sb-font-latin);
+  --font-arabic: var(--sb-font-arabic);
+  --radius-card: var(--sb-radius-card);
+  --spacing-tap: var(--sb-tap);
+}

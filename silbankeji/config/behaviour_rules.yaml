@@ -1,0 +1,35 @@
+version: 1
+hesitation_dwell_ms: 25000
+hesitation_revisits: 3
+struggle_errors: 3
+struggle_repeat_questions: 2
+disengagement_days: 14
+cashout_after_receive_minutes: 30
+gaming_window_hours: 72
+gaming_tiny_millimes: 1000
+unusual_amount_percentile: 95
+signals:
+  hesitation:
+    cooldown_hours: 12
+    once: false
+    muted_by_user: true
+  struggle:
+    cooldown_hours: 6
+    once: false
+    muted_by_user: true
+  disengagement:
+    cooldown_hours: 168
+    once: false
+    muted_by_user: true
+  success:
+    cooldown_hours: null
+    once: true
+    muted_by_user: true
+  risk:
+    cooldown_hours: 1
+    once: false
+    muted_by_user: false
+  gaming:
+    cooldown_hours: null
+    once: true
+    muted_by_user: false
